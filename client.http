@@ -1,0 +1,8 @@
+@base_url = http://localhost:6000
+
+###
+
+
+
+# post request to create a new event
+POST {{base_url}}/event
